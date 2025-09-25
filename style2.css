@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #333;
+    color: #fff;
+    margin: 0;
+}
+
+.stopwatch-container {
+    background-color: #222;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.timer-display {
+    font-size: 4em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.controls button {
+    font-size: 1em;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.start {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+.start:hover {
+    background-color: #27ae60;
+}
+
+.pause {
+    background-color: #e67e22;
+    color: #fff;
+}
+
+.pause:hover {
+    background-color: #d35400;
+}
+
+.reset {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+.reset:hover {
+    background-color: #c0392b;
+}
+
+.lap {
+    background-color: #3498db;
+    color: #fff;
+}
+
+.lap:hover {
+    background-color: #2980b9;
+}
+
+.laps-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+    border-top: 1px solid #444;
+}
+
+.laps-list li {
+    font-size: 1.2em;
+    padding: 10px;
+    border-bottom: 1px solid #444;
+    display: flex;
+    justify-content: space-between;
+}
